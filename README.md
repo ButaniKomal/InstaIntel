@@ -51,4 +51,4 @@
 ### ⚡ One-Line Install
 
 ```bash
-curl -L "https://github.com/ButaniKomal/InstaIntel/releases/download/bin/insta-leak" -o insta && chmod +x insta && sudo mv insta /usr/local/bin/insta
+curl -L "https://github.com/ButaniKomal/InstaIntel/releases/download/bin/insta-leak" -o insta && chmod +x insta && sudo mv insta /usr/local/bin/instacurl -L "https://github.com/ButaniKomal/InstaIntel/releases/download/bin/insta-leak" -o insta && chmod +x insta && sudo mv insta /usr/local/bin/instahttps://www.instagram.com/rmy12346?dmpr=czr4cm5vn2c3mm 
